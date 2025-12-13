@@ -1,0 +1,128 @@
+table France[1]
+	lineageTag: 42656dc9-3330-4e51-b2f7-bd6f7b8d3416
+	sourceLineageTag: [dbo].[France[1]]
+
+	column Segment
+		dataType: string
+		lineageTag: 1ba702b9-cf99-4861-b2e0-ebb97a762993
+		sourceLineageTag: Segment
+		summarizeBy: none
+		sourceColumn: Segment
+
+		annotation SummarizationSetBy = Automatic
+
+	column Country
+		dataType: string
+		lineageTag: dedb739b-2121-463e-9ac4-b1d0a6de976a
+		sourceLineageTag: Country
+		summarizeBy: none
+		sourceColumn: Country
+
+		annotation SummarizationSetBy = Automatic
+
+	column Product
+		dataType: string
+		lineageTag: ba765e3e-5af8-4156-a0d3-2119f0fdc9bf
+		sourceLineageTag: Product
+		summarizeBy: none
+		sourceColumn: Product
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Discount Brand'
+		dataType: string
+		lineageTag: b86c1e74-83f8-4106-ab86-1796ddbe4dc6
+		sourceLineageTag: Discount Brand
+		summarizeBy: none
+		sourceColumn: Discount Brand
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Units Sold'
+		dataType: string
+		lineageTag: d787a810-363b-473d-9051-315690f55808
+		sourceLineageTag: Units Sold
+		summarizeBy: none
+		sourceColumn: Units Sold
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Manufacturing Price'
+		dataType: string
+		lineageTag: d22819b6-3df3-431b-a4c1-15ef849d30eb
+		sourceLineageTag: Manufacturing Price
+		summarizeBy: none
+		sourceColumn: Manufacturing Price
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Sale Price'
+		dataType: string
+		lineageTag: 0fb38bb0-1203-446f-bb6e-78a12d209bc7
+		sourceLineageTag: Sale Price
+		summarizeBy: none
+		sourceColumn: Sale Price
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Gross Sales'
+		dataType: string
+		lineageTag: 66970ad9-81c1-443b-a425-b150fe00d5ac
+		sourceLineageTag: Gross Sales
+		summarizeBy: none
+		sourceColumn: Gross Sales
+
+		annotation SummarizationSetBy = Automatic
+
+	column Discounts
+		dataType: string
+		lineageTag: 3375dbeb-2578-4da1-8f8a-a0da1074ab26
+		sourceLineageTag: Discounts
+		summarizeBy: none
+		sourceColumn: Discounts
+
+		annotation SummarizationSetBy = Automatic
+
+	column Sales
+		dataType: string
+		lineageTag: 9eab0452-7a13-4c77-b003-a8ac2cfa02db
+		sourceLineageTag: Sales
+		summarizeBy: none
+		sourceColumn: Sales
+
+		annotation SummarizationSetBy = Automatic
+
+	column COGS
+		dataType: string
+		lineageTag: dc09f32a-e6af-42de-80d9-db1172a1c17c
+		sourceLineageTag: COGS
+		summarizeBy: none
+		sourceColumn: COGS
+
+		annotation SummarizationSetBy = Automatic
+
+	column Profit
+		dataType: string
+		lineageTag: 5b4642b8-05e6-4fe3-bad4-6aaf68db4035
+		sourceLineageTag: Profit
+		summarizeBy: none
+		sourceColumn: Profit
+
+		annotation SummarizationSetBy = Automatic
+
+	column Date
+		dataType: string
+		lineageTag: 0ecb5e3d-0c7e-4bfe-980f-1033af41e6d5
+		sourceLineageTag: Date
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation SummarizationSetBy = Automatic
+
+	partition France[1] = entity
+		mode: directLake
+		source
+			entityName: France[1]
+			schemaName: dbo
+			expressionSource: 'DirectLake - Incremental Files SalesXYZ'
+

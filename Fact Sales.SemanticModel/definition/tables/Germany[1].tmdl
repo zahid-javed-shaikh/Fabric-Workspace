@@ -1,0 +1,128 @@
+table Germany[1]
+	lineageTag: f4d72ce9-4d29-44c5-b340-96b0c1e66803
+	sourceLineageTag: [dbo].[Germany[1]]
+
+	column Segment
+		dataType: string
+		lineageTag: 2be64f04-ab96-4ff0-8a44-bcfae8c4cc5c
+		sourceLineageTag: Segment
+		summarizeBy: none
+		sourceColumn: Segment
+
+		annotation SummarizationSetBy = Automatic
+
+	column Country
+		dataType: string
+		lineageTag: dbccbdf3-c129-431b-9fc1-4651ed896191
+		sourceLineageTag: Country
+		summarizeBy: none
+		sourceColumn: Country
+
+		annotation SummarizationSetBy = Automatic
+
+	column Product
+		dataType: string
+		lineageTag: 9e8cd064-74ce-4285-9f5d-4fd65193878e
+		sourceLineageTag: Product
+		summarizeBy: none
+		sourceColumn: Product
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Discount Brand'
+		dataType: string
+		lineageTag: c5554ab2-8b45-467e-aa48-d1f8882607b5
+		sourceLineageTag: Discount Brand
+		summarizeBy: none
+		sourceColumn: Discount Brand
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Units Sold'
+		dataType: string
+		lineageTag: 8a05e71e-ae0f-4a64-a4ec-b159acb64ce6
+		sourceLineageTag: Units Sold
+		summarizeBy: none
+		sourceColumn: Units Sold
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Manufacturing Price'
+		dataType: string
+		lineageTag: e4affca0-7394-4fcf-bafb-342145ef5cbd
+		sourceLineageTag: Manufacturing Price
+		summarizeBy: none
+		sourceColumn: Manufacturing Price
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Sale Price'
+		dataType: string
+		lineageTag: be3c97c2-98be-43d2-90c2-94884bc40ec8
+		sourceLineageTag: Sale Price
+		summarizeBy: none
+		sourceColumn: Sale Price
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Gross Sales'
+		dataType: string
+		lineageTag: bf1630b2-0f8a-4fc7-bbec-c4e70ca9dc81
+		sourceLineageTag: Gross Sales
+		summarizeBy: none
+		sourceColumn: Gross Sales
+
+		annotation SummarizationSetBy = Automatic
+
+	column Discounts
+		dataType: string
+		lineageTag: ef1c937e-c090-46dc-8e18-2ac02e46ad5a
+		sourceLineageTag: Discounts
+		summarizeBy: none
+		sourceColumn: Discounts
+
+		annotation SummarizationSetBy = Automatic
+
+	column Sales
+		dataType: string
+		lineageTag: 6f225052-c115-4e79-8bac-6c8a9b647f2b
+		sourceLineageTag: Sales
+		summarizeBy: none
+		sourceColumn: Sales
+
+		annotation SummarizationSetBy = Automatic
+
+	column COGS
+		dataType: string
+		lineageTag: 064536ac-d428-4924-b4ac-364f881c1f09
+		sourceLineageTag: COGS
+		summarizeBy: none
+		sourceColumn: COGS
+
+		annotation SummarizationSetBy = Automatic
+
+	column Profit
+		dataType: string
+		lineageTag: 9ba71fa9-ac18-4944-b253-0f3510946be9
+		sourceLineageTag: Profit
+		summarizeBy: none
+		sourceColumn: Profit
+
+		annotation SummarizationSetBy = Automatic
+
+	column Date
+		dataType: string
+		lineageTag: 5b335c20-3444-4637-a341-d3f2a5495cb0
+		sourceLineageTag: Date
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Germany[1] = entity
+		mode: directLake
+		source
+			entityName: Germany[1]
+			schemaName: dbo
+			expressionSource: 'DirectLake - Incremental Files SalesXYZ'
+

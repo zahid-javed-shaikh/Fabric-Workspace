@@ -1,0 +1,9 @@
+expression 'DirectLake - Incremental Files SalesXYZ' =
+		let
+		    Source = AzureStorage.DataLake("https://onelake.dfs.fabric.microsoft.com/b3c4b576-b3e2-4407-a5dd-e3b33db14df0/944a9362-d665-42d5-a8cb-93ffd5598770", [HierarchicalNavigation=true])
+		in
+		    Source
+	lineageTag: 01207969-dd5f-4145-bbc3-81c8934eeb1e
+
+	annotation PBI_IncludeFutureArtifacts = False
+

@@ -1,0 +1,128 @@
+table Canada[1]
+	lineageTag: 06f7cd16-af05-48eb-9914-9a35d13c3d78
+	sourceLineageTag: [dbo].[Canada[1]]
+
+	column Segment
+		dataType: string
+		lineageTag: 03be6641-1946-4649-bbab-eaaba2d42fbc
+		sourceLineageTag: Segment
+		summarizeBy: none
+		sourceColumn: Segment
+
+		annotation SummarizationSetBy = Automatic
+
+	column Country
+		dataType: string
+		lineageTag: f009c473-f487-422f-bc8e-7b5afdc1bfe9
+		sourceLineageTag: Country
+		summarizeBy: none
+		sourceColumn: Country
+
+		annotation SummarizationSetBy = Automatic
+
+	column Product
+		dataType: string
+		lineageTag: 45c123f3-b2af-4050-b6a4-5bffd578f426
+		sourceLineageTag: Product
+		summarizeBy: none
+		sourceColumn: Product
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Discount Brand'
+		dataType: string
+		lineageTag: ba51a0e2-8bdd-4183-b4a8-4253b59f62c0
+		sourceLineageTag: Discount Brand
+		summarizeBy: none
+		sourceColumn: Discount Brand
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Units Sold'
+		dataType: string
+		lineageTag: c1e4a48e-4cd0-4b18-9363-6af61f3119e6
+		sourceLineageTag: Units Sold
+		summarizeBy: none
+		sourceColumn: Units Sold
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Manufacturing Price'
+		dataType: string
+		lineageTag: 3242af08-8552-495b-81d7-9b0d1fd55a24
+		sourceLineageTag: Manufacturing Price
+		summarizeBy: none
+		sourceColumn: Manufacturing Price
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Sale Price'
+		dataType: string
+		lineageTag: 6f415b39-5651-457c-a059-e06a03c2fa88
+		sourceLineageTag: Sale Price
+		summarizeBy: none
+		sourceColumn: Sale Price
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Gross Sales'
+		dataType: string
+		lineageTag: 6e4ba764-a7a2-436e-bfcf-1ac5270bed04
+		sourceLineageTag: Gross Sales
+		summarizeBy: none
+		sourceColumn: Gross Sales
+
+		annotation SummarizationSetBy = Automatic
+
+	column Discounts
+		dataType: string
+		lineageTag: c70d2cef-5818-4aa8-8ad6-9e626feec6f4
+		sourceLineageTag: Discounts
+		summarizeBy: none
+		sourceColumn: Discounts
+
+		annotation SummarizationSetBy = Automatic
+
+	column Sales
+		dataType: string
+		lineageTag: 5ff77b80-5242-41c0-9ce2-ac80e3d5de9d
+		sourceLineageTag: Sales
+		summarizeBy: none
+		sourceColumn: Sales
+
+		annotation SummarizationSetBy = Automatic
+
+	column COGS
+		dataType: string
+		lineageTag: 33279310-6718-4b18-a1f5-5ec71fbb7f07
+		sourceLineageTag: COGS
+		summarizeBy: none
+		sourceColumn: COGS
+
+		annotation SummarizationSetBy = Automatic
+
+	column Profit
+		dataType: string
+		lineageTag: 9bc996fc-fc8f-4266-90d3-e3202d3367c1
+		sourceLineageTag: Profit
+		summarizeBy: none
+		sourceColumn: Profit
+
+		annotation SummarizationSetBy = Automatic
+
+	column Date
+		dataType: string
+		lineageTag: a2b3eacc-82ad-4ab0-9c7a-13ac1b1e0b21
+		sourceLineageTag: Date
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Canada[1] = entity
+		mode: directLake
+		source
+			entityName: Canada[1]
+			schemaName: dbo
+			expressionSource: 'DirectLake - Incremental Files SalesXYZ'
+
